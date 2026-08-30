@@ -1,23 +1,23 @@
 const portfolioImages = {
     maps: [
         {src: 'maps/gojo_upscaled_4k.png', alt: 'profilePic', class: 'map-example-pic'},
-        {src: 'maps/infinity_upscaled_4k.png', alt: 'profilePic', class: 'map-example-pic'},
-        {src: 'maps/stylisedBridgeMap.png', alt: 'profilePic', class: 'map-example-pic'},
+        {src: 'maps/courtRoom.png', alt: 'profilePic', class: 'map-example-pic'},
+        {src: 'maps/dragonballZ.png', alt: 'profilePic', class: 'map-example-pic'},
         {src: 'maps/stylisedLobby.jfif', alt: 'profilePic', class: 'map-example-pic'},
         {src: 'maps/animeThing.png', alt: 'profilePic', class: 'map-example-pic'},
-        {src: 'maps/sheriff_lobby.png', alt: 'profilePic', class: 'map-example-pic'},
+        {src: 'maps/village.png', alt: 'profilePic', class: 'map-example-pic'},
         {src: 'maps/dreamscape.png', alt: 'profilePic', class: 'map-example-pic'},
-        {src: 'maps/pixel.png', alt: 'profilePic', class: 'map-example-pic'},
+        {src: 'maps/tokyoKyoto.png', alt: 'profilePic', class: 'map-example-pic'},
     ],
 
     models: [
         {src: 'models/gojo.png', alt: 'profilePic', class: 'map-example-pic'},
         {src: 'models/gojopt2.png', alt: 'profilePic', class: 'map-example-pic'},
         {src: 'models/infinity.png', alt: 'profilePic', class: 'map-example-pic'},
-        {src: 'models/infinitypt2.png', alt: 'profilePic', class: 'map-example-pic'},
+        {src: 'models/rocks.png', alt: 'profilePic', class: 'map-example-pic'},
         {src: 'models/windmill.png', alt: 'profilePic', class: 'map-example-pic'},
-        {src: 'models/trees.png', alt: 'profilePic', class: 'map-example-pic'},
-        {src: 'models/ruins.png', alt: 'profilePic', class: 'map-example-pic'},
+        {src: 'models/newtrees.png', alt: 'profilePic', class: 'map-example-pic'},
+        {src: 'models/alchemist.png', alt: 'profilePic', class: 'map-example-pic'},
         {src: 'models/docs.png', alt: 'profilePic', class: 'map-example-pic'},
     ],
 
@@ -41,6 +41,14 @@ const games = [
     thumbnail: "gameThumbnails/avatarOutfit.png",
     url: "https://www.roblox.com/games/10810086665/Avatar-Outfit-Creator",
     visits: "235.4M+"
+  },
+
+     {
+    placeID: 129619503633658,
+    name: "Project: Aura",
+    thumbnail: "gameThumbnails/projectAuraThumb.png",
+    url: "https://www.roblox.com/games/129619503633658/Project-Aura",
+    visits: "93.4k+"
   },
 
   {
