@@ -1,9 +1,9 @@
 const portfolioImages = {
     maps: [
         {src: 'maps/gojo_upscaled_4k.png', alt: 'profilePic', class: 'map-example-pic'},
-        {src: 'maps/saloonMap.png', alt: 'profilePic', class: 'map-example-pic'},
+        {src: 'maps/store.png', alt: 'profilePic', class: 'map-example-pic'},
         {src: 'maps/dragonballZ.png', alt: 'profilePic', class: 'map-example-pic'},
-        {src: 'maps/court.png', alt: 'profilePic', class: 'map-example-pic'},
+        {src: 'maps/Court.png', alt: 'profilePic', class: 'map-example-pic'},
         {src: 'maps/animeThing.png', alt: 'profilePic', class: 'map-example-pic'},
         {src: 'maps/village.png', alt: 'profilePic', class: 'map-example-pic'},
         {src: 'maps/dreamscape.png', alt: 'profilePic', class: 'map-example-pic'},
