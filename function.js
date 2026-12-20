@@ -1,13 +1,15 @@
 const portfolioImages = {
     maps: [
         {src: 'maps/gojo_upscaled_4k.png', alt: 'profilePic', class: 'map-example-pic'},
-        {src: 'maps/courtRoom.png', alt: 'profilePic', class: 'map-example-pic'},
+        {src: 'maps/saloonMap.png', alt: 'profilePic', class: 'map-example-pic'},
         {src: 'maps/dragonballZ.png', alt: 'profilePic', class: 'map-example-pic'},
-        {src: 'maps/stylisedLobby.jfif', alt: 'profilePic', class: 'map-example-pic'},
+        {src: 'maps/court.png', alt: 'profilePic', class: 'map-example-pic'},
         {src: 'maps/animeThing.png', alt: 'profilePic', class: 'map-example-pic'},
         {src: 'maps/village.png', alt: 'profilePic', class: 'map-example-pic'},
         {src: 'maps/dreamscape.png', alt: 'profilePic', class: 'map-example-pic'},
+        {src: 'maps/rivalsTypeMap.png', alt: 'profilePic', class: 'map-example-pic'},
         {src: 'maps/tokyoKyoto.png', alt: 'profilePic', class: 'map-example-pic'},
+        {src: 'maps/aStudMap.png', alt: 'profilePic', class: 'map-example-pic'},
     ],
 
     models: [
@@ -15,10 +17,10 @@ const portfolioImages = {
         {src: 'models/gojopt2.png', alt: 'profilePic', class: 'map-example-pic'},
         {src: 'models/infinity.png', alt: 'profilePic', class: 'map-example-pic'},
         {src: 'models/rocks.png', alt: 'profilePic', class: 'map-example-pic'},
-        {src: 'models/windmill.png', alt: 'profilePic', class: 'map-example-pic'},
-        {src: 'models/newtrees.png', alt: 'profilePic', class: 'map-example-pic'},
-        {src: 'models/alchemist.png', alt: 'profilePic', class: 'map-example-pic'},
-        {src: 'models/docs.png', alt: 'profilePic', class: 'map-example-pic'},
+        {src: 'models/westernAssets.png', alt: 'profilePic', class: 'map-example-pic'},
+        {src: 'models/enclosures.png', alt: 'profilePic', class: 'map-example-pic'},
+        {src: 'models/studCrates.png', alt: 'profilePic', class: 'map-example-pic'},
+        {src: 'models/alvinAssets.png', alt: 'profilePic', class: 'map-example-pic'},
     ],
 
     coding: [
